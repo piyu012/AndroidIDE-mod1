@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="126903" tvg-name="Hanuman Ansh" tvg-logo="https://imgcompress.vodafoneplay.in/sonyliv/1280x720/videoasset_images/manage_file/1000030175/1795787682451121_Hanuman_Ansh_Landscape_Thumb.jpg" group-title="Movies",Hanuman Ansh (2026)
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://wv-sony.service.expressplay.com/hms/wv/rights/?ExpressPlayToken=CAA2T1gfKaIAJDFhZWU2MmNiLTA2YzQtNDFmZC1iZjdkLWRhZDg2NWFlNWNmYwAAAIDLrPK3zc-xtCjpVVI97hfhE6deRiO7YGJSp2TARx3UGZLyW_ffyrqXU5TbXHqRY6jpQG8t8TYko14a8GSqvllmoRTO9PNIXRUbo0fw9r6sE6O5zJI7KEBrG2HftbZgpfxn6hRheKTPUg2I2x6R9TSw7F27Re3J59ovlN292_kSR3464BmYMpWVRhM6ZV5UjvHUFv_5&id=71f87a44f87c6febaf4dd26f43fd397290847798|Content-Type=application/octet-stream|R{SSM}|R
+https://vimtvdrm.sonyliv.com/DASH/f16091f2059b46618057c6b0bbfe8aed/1795627708/baseline-std-v4/lives_Movie_Hanuman_Ansh_drm_hin_baseline-800300010.mpd?contentId=1090553605&cpCustomerId=01a19347e1a872bfbb210891cd80ec62&deviceId=VIMTV-Server&partner=VIMTV&partnerId=1556784498&platform=ANDROID_PHONE&user-agent=Apache-HttpClient%2F4.5.13+%28Java%2F1.8.0_514%29&hdnea=exp%3D1796001865%7Eacl%3D*%7Eid%3D155678449801a19347e1a872bfbb210891cd80ec62%7Ehmac%3Dd396ccd5164e1c8416a9d4b40d0f3d80baafb6d713388d516b13bbf2c1bafbd2&sku_name=liv_mobilepack_vimtv_1m
